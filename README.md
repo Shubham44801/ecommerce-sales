@@ -1,12 +1,12 @@
-# Ecommerce-sales & Perfoemance analytics(Cart2Insight)
-An end-to-end data analytics and business intelligence project analyzing e-commerce order lifecycle,deliery performance, customer satisfaction, and revenue trends.
-This repository covers data clening, feature engineering, statistical hypothesis testing, MYSQL database integration, and an interactive Streamlit KPI dashboard.
+# Ecommerce-sales & Performance analytics(Cart2Insight)
+An end-to-end data analytics and business intelligence project analyzing e-commerce order lifecycle,delivery performance, customer satisfaction, and revenue trends.
+This repository covers data cleaning, feature engineering, statistical hypothesis testing, MYSQL database integration, and an interactive Streamlit KPI dashboard.
 
 ## Project Overview
-The goal of this project is to uncover actionable business insight from multi-table  e-commerce transaction data(orders, orders items ,payments etc) and present them through a live executive dashboard.
+The goal of this project is to uncover actionable business insights from multi-table  e-commerce transaction data(orders, orders items ,payments etc.) and present them through a live executive dashboard.
 
 ## Key Analytical Areas
-*  Data Cleaning & Quality Assurance: Handles missing timestamps across order statuses, validated seller city_state consistency, and atandarized datetime formats.
+*  Data Cleaning & Quality Assurance: Handles missing timestamps across order statuses, validated seller city_state consistency, and standarized datetime formats.
 *  Feature Engineering: Created operational metrics including delivery duration(delivery_days), delivery duration(delivery_delay),support response time(response_time_hours), and time-based cohorts(year_month, day of week, hour)
 
 ### Statistical Hypothesis testing:
