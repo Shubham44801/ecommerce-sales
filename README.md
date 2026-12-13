@@ -1,4 +1,4 @@
-# Ecommerce-sales & Performance analytics(Cart2Insight)
+# Ecommerce-sales & Performance Analytics
 An end-to-end data analytics and business intelligence project analyzing e-commerce order lifecycle,delivery performance, customer satisfaction, and revenue trends.
 This repository covers data cleaning, feature engineering, statistical hypothesis testing, MYSQL database integration, and an interactive Streamlit KPI dashboard.
 
